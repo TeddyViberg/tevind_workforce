@@ -1,0 +1,88 @@
+{
+ "app": "tevind_workforce",
+ "creation": "2026-06-02 14:39:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "users",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "users",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Workforce Entity",
+   "link_to": "Workforce Entity",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "file-text",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "User Work Contract",
+   "link_to": "User Work Contract",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "timer",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Work Entry",
+   "link_to": "Work Entry",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "settings",
+   "indent": 0,
+   "keep_closed": 1,
+   "label": "Core",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Section Break"
+  },
+  {
+   "child": 1,
+   "collapsible": 1,
+   "icon": "",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Tevind Workforce Specification Request",
+   "link_to": "Tevind Workforce Specification Request",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 1,
+   "collapsible": 1,
+   "icon": "",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Tevind Workforce Configuration",
+   "link_to": "Tevind Workforce Configuration",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-02 14:39:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tevind Workforce",
+ "name": "Workforce",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Workforce"
+}

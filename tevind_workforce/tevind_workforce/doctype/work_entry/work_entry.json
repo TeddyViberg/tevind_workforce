@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-06-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "user_work_contract",
+  "section_break_time",
+  "start_time",
+  "end_time",
+  "tokens_used",
+  "work_location",
+  "section_break_reflection",
+  "motivation_level",
+  "todays_goals",
+  "work_satisfaction",
+  "self_evaluation"
+ ],
+ "fields": [
+  {
+   "fieldname": "user_work_contract",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "User Work Contract",
+   "options": "User Work Contract",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_time",
+   "fieldtype": "Section Break",
+   "label": "Time and Location"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Start Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time"
+  },
+  {
+   "default": "0",
+   "fieldname": "tokens_used",
+   "fieldtype": "Int",
+   "label": "Tokens Used",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "work_location",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Work Location",
+   "options": "IN HOUSE\nDEPLOYED\nREMOTE",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_reflection",
+   "fieldtype": "Section Break",
+   "label": "Reflection"
+  },
+  {
+   "fieldname": "motivation_level",
+   "fieldtype": "Select",
+   "label": "Motivation Level",
+   "options": "Self-forcing\nMid\nMotivated\nExcited"
+  },
+  {
+   "fieldname": "todays_goals",
+   "fieldtype": "Text",
+   "label": "Today's Goals"
+  },
+  {
+   "fieldname": "work_satisfaction",
+   "fieldtype": "Select",
+   "label": "Satisfaction with Today's Work",
+   "options": "Unsatisfied\nNeutral\nSatisfied"
+  },
+  {
+   "fieldname": "self_evaluation",
+   "fieldtype": "Text",
+   "label": "Self Evaluation"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tevind Workforce",
+ "name": "Work Entry",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "user_work_contract,work_location",
+ "sort_field": "start_time",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

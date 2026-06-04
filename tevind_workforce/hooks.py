@@ -11,15 +11,14 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "tevind_workforce",
-# 		"logo": "/assets/tevind_workforce/logo.png",
-# 		"title": "Tevind Workforce",
-# 		"route": "/tevind_workforce",
-# 		"has_permission": "tevind_workforce.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "tevind_workforce",
+		"logo": "/assets/tevind_workforce/images/icon.png",
+		"title": "Tevind Workforce",
+		"route": "/app/workforce",
+	}
+]
 
 # Includes in <head>
 # ------------------

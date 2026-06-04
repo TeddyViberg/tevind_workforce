@@ -1,0 +1,77 @@
+{
+ "app": "tevind_workforce",
+ "charts": [],
+ "content": "[{\"id\":\"workforce_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Tevind Workforce</span>\",\"col\":12}},{\"id\":\"workforce_shortcuts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Workforce Entity\",\"col\":4}},{\"id\":\"work_contract_shortcuts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"User Work Contract\",\"col\":4}},{\"id\":\"work_entry_shortcuts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Work Entry\",\"col\":4}},{\"id\":\"core_spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"core_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\">Core</span>\",\"col\":12}},{\"id\":\"spec_request_shortcut\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tevind Workforce Specification Request\",\"col\":6}},{\"id\":\"configuration_shortcut\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tevind Workforce Configuration\",\"col\":6}}]",
+ "creation": "2026-06-02 11:57:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "users",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Workforce",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-06-02 11:57:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tevind Workforce",
+ "name": "Workforce",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Workforce Entity",
+   "link_to": "Workforce Entity",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "User Work Contract",
+   "link_to": "User Work Contract",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Work Entry",
+   "link_to": "Work Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Tevind Workforce Specification Request",
+   "link_to": "Tevind Workforce Specification Request",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Gray",
+   "doc_view": "Form",
+   "label": "Tevind Workforce Configuration",
+   "link_to": "Tevind Workforce Configuration",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Workforce",
+ "type": "Workspace"
+}
